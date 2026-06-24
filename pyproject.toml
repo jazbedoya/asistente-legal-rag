@@ -1,0 +1,22 @@
+[project]
+name = "asistente-legal-rag"
+version = "0.1.0"
+description = "Sistema RAG para consultar contratos de arrendamiento con LangChain, Google Gemini y Chroma"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain>=1.2.17",
+    "langchain-classic>=1.0.7",
+    "langchain-community>=0.4.1",
+    "langchain-google-genai>=4.2.2",
+    "langchain-text-splitters>=1.1.2",
+    "pypdf>=6.11.0",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.57.0",
+]
+
+[dependency-groups]
+dev = [
+    "reportlab>=4.0.0",
+]

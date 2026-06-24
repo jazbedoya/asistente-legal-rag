@@ -1,0 +1,21 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*.tmp.*
+
+# Base vectorial generada (se reconstruye con ingest.py)
+chroma_db/
+
+# Credenciales (por si acaso)
+credenciales.json
+token.json
+*credentials*.json
+
+# Sistema
+.DS_Store
+Thumbs.db
